@@ -1,0 +1,38 @@
+<div align="center">
+
+```
+   /\_/\
+  ( o.o )   blackcatseo
+   > ^ <    SEO technique · SEO sémantique · visibilité dans les IA
+```
+
+**Agence SEO / GEO à Montréal. Plus de 15 ans à lire ce que Google ne dit pas.**
+
+[blackcatseo.ca](https://blackcatseo.ca/) · [Agence GEO Montréal](https://blackcatseo.ca/geo-montreal/) · [Série LEAK](https://blackcatseo.ca/category/leaks/)
+
+</div>
+
+---
+
+```bash
+$ cat /etc/blackcat/manifeste
+```
+
+- On publie ce qu'on vérifie. Un attribut sans source n'existe pas.
+- On sépare la doc, l'interprétation et la pratique. Toujours.
+- On écrit en français d'abord, parce que le SEO francophone mérite mieux que des traductions.
+- Petite équipe, grande implication.
+
+```bash
+$ ls ~/repos
+```
+
+| Dépôt | Ce que c'est |
+|---|---|
+| [leak-atlas](https://github.com/blackcat-seo/leak-atlas) | L'atlas vérifié du leak GoogleApi.ContentWarehouse.V1 : 69 attributs, ce que dit la doc, ce qu'on en lit, ce qu'on en fait. [Explorateur en ligne](https://blackcat-seo.github.io/leak-atlas/) · [Checklist d'audit](https://github.com/blackcat-seo/leak-atlas/blob/main/CHECKLIST.md) |
+
+<div align="center">
+
+`ce que Google ne dit pas, le chat l'a lu.`
+
+</div>
