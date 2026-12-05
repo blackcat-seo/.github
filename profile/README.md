@@ -30,6 +30,7 @@ $ ls ~/repos
 | Dépôt | Ce que c'est |
 |---|---|
 | [leak-atlas](https://github.com/blackcat-seo/leak-atlas) | L'atlas vérifié du leak GoogleApi.ContentWarehouse.V1 : 71 attributs, ce que dit la doc, ce qu'on en lit, ce qu'on en fait. [Explorateur en ligne](https://blackcat-seo.github.io/leak-atlas/) · [Checklist d'audit](https://github.com/blackcat-seo/leak-atlas/blob/main/CHECKLIST.md) |
+| [google-dit-vs-leak](https://github.com/blackcat-seo/google-dit-vs-leak) | Ce que Google a dit publiquement, face à ce que sa propre doc montre : clics, sandbox, autorité de site, Chrome. Deux sources par ligne, vérifié contre le code source du leak. |
 
 <div align="center">
 
